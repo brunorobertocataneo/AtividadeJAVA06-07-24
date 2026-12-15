@@ -1,10 +1,10 @@
-public class Atividade1 {
+public class Atividade1Cachorro {
     // Atributos
     private String nome;
     private String raca;
     private String pata;
 
-    public Atividade1(String nome, String raca, String pata) {
+    public Atividade1Cachorro(String nome, String raca, String pata) {
         this.nome = nome;
         this.raca = raca;
         this.pata = pata;
