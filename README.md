@@ -10,4 +10,19 @@ Exercício de modelagem de classes com atributos, construtores e métodos.
 - [Pessoa](Pessoa.java)
 - [Produto](Produto.java)
 
-Para estudar as classes, abra os arquivos em uma IDE Java e use uma classe de teste com `main` para instanciar os objetos e chamar seus métodos.
+## Executar a demonstração de Cachorro
+
+Com um JDK instalado, execute na raiz do repositório:
+
+```sh
+javac -encoding UTF-8 Cachorro.java
+java Cachorro
+```
+
+O método `main` cria um cachorro chamado TOBI e chama os métodos de detalhes, latido e patinha:
+
+```text
+Cachorro: TOBI, Raça: Vira-lata, Patas: 4
+O TOBI está latindo!
+TOBI está te dando uma patinha!
+```
