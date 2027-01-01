@@ -5,6 +5,9 @@ public class Cachorro {
     private int pata; // assume pata is the number of paws
 
     public Cachorro(String nome, String raca, int pata) {
+        if (pata < 0) {
+            throw new IllegalArgumentException("A quantidade de patas não pode ser negativa.");
+        }
         this.nome = nome;
         this.raca = raca;
         this.pata = pata;
